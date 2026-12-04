@@ -1,10 +1,11 @@
 
+# 🏭 INDUSTRIAL SURFACE DEFECT INSPECTION
 
-\<h1 align="center">🏭 INDUSTRIAL SURFACE DEFECT INSPECTION\</h1>
+<p align="center"><strong>AI-Powered Industrial Quality Inspection</strong></p>
 
-\<p align="center">   \<strong>AI-Powered Industrial Quality Inspection\</strong> \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/DEEP%20LEARNING-6C63FF?style=for-the-badge](https://img.shields.io/badge/DEEP%20LEARNING-6C63FF?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/YOLO-OBJECT%20DETECTION-00A896?style=for-the-badge](https://img.shields.io/badge/YOLO-OBJECT%20DETECTION-00A896?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/COMPUTER%20VISION-FF8C42?style=for-the-badge](https://img.shields.io/badge/COMPUTER%20VISION-FF8C42?style=for-the-badge)" /> \</p>
+![Deep Learning](https://img.shields.io/badge/DEEP%20LEARNING-6C63FF?style=for-the-badge)
+![YOLO](https://img.shields.io/badge/YOLO-OBJECT%20DETECTION-00A896?style=for-the-badge)
+![Computer Vision](https://img.shields.io/badge/COMPUTER%20VISION-FF8C42?style=for-the-badge)
 
 ---
 
